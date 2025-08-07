@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Far West Tours - Explorando o Texas</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Rye&family=Cinzel:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <h1>🌵 Far West Tours</h1>
+    <p>Uma jornada pelo Velho Oeste no coração do Texas!</p>
+  </header>
+
+  <section class="introducao">
+    <h2>Sobre a História</h2>
+    <p>Explore o legado do Velho Oeste nos locais mais emblemáticos do Texas. De saloons a fortes, viva a cultura que moldou o Oeste americano.</p>
+  </section>
+
+  <section class="pontos">
+    <h2>Pontos Turísticos Históricos</h2>
+    <div class="cards">
+      <!-- Card 1 -->
+      <div class="card">
+        <img src="img/the-alamo-texas-1-1024x910.jpg" alt="The Alamo">
+        <h3>The Alamo</h3>
+        <p><strong>Cidade:</strong> San Antonio</p>
+        <p>Local da famosa Batalha de 1836, símbolo da luta texana por independência.</p>
+      </div>
+
+      <!-- Outros pontos turísticos -->
+      <div class="card">
+        <img src="img/The-Fort-Worth-Herd-Stockyards-Sign-1024x683.jpg" alt="Fort Worth Stockyards">
+        <h3>Fort Worth Stockyards</h3>
+        <p><strong>Cidade:</strong> Fort Worth</p>
+        <p>Distrito histórico com rodeios, cowboys e tradições do Velho Oeste.</p>
+      </div>
+
+      <div class="card">
+         <img src="img/praca-em-frente-a-praia.jpg" alt="Dodge City Museum">
+         <h3>Dodge City Museum</h3>
+         <p><strong>Cidade:</strong> Amarillo</p>
+         <p>Museu que exibe a história da região e sua relação com o Velho Oeste.</p>
+     </div>
+
+
+        <div class="card">
+           <img src="img/gettynandfsa_widelg.webp" alt="Historic Fort Concho">
+         <h3>Historic Fort Concho</h3>
+         <p><strong>Cidade:</strong> San Angelo</p>
+         <p>Forte militar do século XIX que protegeu o Texas durante a expansão para o Oeste.</p>
+        </div>
+
+      <div class="card">
+        <img src="img/Bordel--scaled.webp" alt="Pioneer Town">
+        <h3>Pioneer Town</h3>
+        <p><strong>Cidade:</strong> Wimberley</p>
+        <p>Uma vila recriada como nos tempos do Velho Oeste.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="mapa">
+    <h2>🗺️ Mapa Interativo</h2>
+    <div id="map"></div>
+  </section>
+
+  <footer>
+    <p>© 2025 Far West Tours. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script src="jsva.js"></script>
+</body>
+</html>
